@@ -51,9 +51,14 @@
               type="tel"
               title="Exiba instruções claras quando o valor não corresponder ao padrão"
               name="userPhoneNumber"
-              placeholder="DDD + números sem espaço ou hífen"
               pattern="[0-9]{11}"
+              placeholder="DDD + números sem espaço ou hífen"
+              aria-describedby="phoneHelp"
             />
+            <small id="phoneHelp"
+              >Preencha com 11 dígitos no format: DDD + números sem espaços ou
+              hífen.</small
+            >
 
             <br />
 
